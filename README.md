@@ -22,9 +22,9 @@ issue → runner → патч → тесты → PR. Allowlist путей, бе�
 HTML/CSS/JS + Telegram WebApp.
 **Код:** [nordekor-mini-app](https://github.com/veless222/nordekor-mini-app)
 
-### Nordicore Agent — private
-Industrial agent platform: тикеты, смены, job, human-gate, MCP, learning loop.
-Код и детали — по запросу (NDA). Архитектура и demo — на созвоне.
+### 4. Nordicore Agent — industrial agent platform
+Тикеты, смены, job, human-gate, MCP, evidence, learning loop. Код приватный (NDA).
+**Case study:** [nordicore-agent-case](https://github.com/veless222/nordicore-agent-case) · demo/архитектурный разбор — по запросу.
 
 ## Что умею
 
