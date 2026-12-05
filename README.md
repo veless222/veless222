@@ -42,6 +42,10 @@ Python · FastAPI · Pydantic · React/TypeScript · Node · PostgreSQL · Docke
 
 Сайт: [veless222.github.io](https://veless222.github.io/)
 
+## Language Lab
+
+Обучение агента русскому языку без смешивания нормативного и интерпретативного слоёв: SFT/LoRA, IAA, провенанс; «Коловрат» — `modern_myth`, не древний канон. [case](https://github.com/veless222/language-lab-case)
+
 ## Мобильные приложения
 
 iOS/Android: Capacitor-пульт, ARKit/LiDAR-сканер, Android-игры и demo-приложения. Каталог: [все проекты](https://veless222.github.io/projects.html#mobile)
