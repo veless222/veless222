@@ -42,6 +42,10 @@ Python · FastAPI · Pydantic · React/TypeScript · Node · PostgreSQL · Docke
 
 Сайт: [veless222.github.io](https://veless222.github.io/)
 
+## Все проекты
+
+Карта: [project-atlas](https://github.com/veless222/project-atlas) · [страница проектов](https://veless222.github.io/projects.html)
+
 ## Контакты
 
 - Сайт: [nordicore.ru](https://nordicore.ru/)
