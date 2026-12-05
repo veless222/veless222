@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/nordekor-logo.jpg" width="96" alt="Nordekor"></p>
+<p align="center"><img src="assets/nordekor-logo.png" width="96" alt="Nordekor"></p>
 
 # Industrial AI · agent systems
 
