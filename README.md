@@ -1,0 +1,44 @@
+# Industrial AI · agent systems
+
+Строю проверяемые AI-системы для промышленности и сервиса: human-in-the-loop,
+MCP-инструменты, evidence-first отчёты, детерминированные правила и честные ограничения.
+
+Не «ещё один чат с нейросетью», а инженерия вокруг агента: кто принимает решение,
+что считается доказательством, что происходит при сбое и где человек обязателен.
+
+## Флагманы
+
+### 1. Вибродиагностика — от спектра к проверяемому отчёту
+ISO 10816-3, детерминированные правила, evidence на каждый вывод, RAG отдельно от диагноза.
+**Case study:** [vibro-diagnostics-case](https://github.com/veless222/vibro-diagnostics-case)
+
+### 2. Grok → DeepSeek: агент через GitHub
+Grok имеет только GitHub — мост запускает DeepSeek через Actions:
+issue → runner → патч → тесты → PR. Allowlist путей, без доступа к серверу.
+**Код:** [grok-deepseek-bridge](https://github.com/veless222/grok-deepseek-bridge)
+
+### 3. Nordekor — Telegram Mini App
+Лид-магнит: за 5 вопросов показывает, где ИИ-агент окупится, а где нет.
+HTML/CSS/JS + Telegram WebApp.
+**Код:** [nordekor-mini-app](https://github.com/veless222/nordekor-mini-app)
+
+### Nordicore Agent — private
+Industrial agent platform: тикеты, смены, job, human-gate, MCP, learning loop.
+Код и детали — по запросу (NDA). Архитектура и demo — на созвоне.
+
+## Что умею
+
+- проектировать агентные системы с human-in-the-loop;
+- строить MCP/tool-слои и безопасные границы;
+- делать детерминированное ядро + LLM только там, где он уместен;
+- упаковывать сложное в отчёт, который понимает не только инженер;
+- доводить до тестов, CI, Docker и эксплуатации.
+
+## Стек
+
+Python · FastAPI · Pydantic · React/TypeScript · Node · PostgreSQL · Docker · MCP · RAG · GitHub Actions.
+
+## Контакты
+
+- Сайт: [nordicore.ru](https://nordicore.ru/)
+- Telegram: [@nordekor](https://t.me/nordekor)
