@@ -50,7 +50,7 @@ Python · FastAPI · Pydantic · React/TypeScript · Node · PostgreSQL · Docke
 
 ## Мобильные приложения
 
-iOS/Android: Capacitor-пульт, ARKit/LiDAR-сканер, Android-игры и demo-приложения. Каталог: [все проекты](https://veless222.github.io/projects.html#mobile)
+iOS/Android: Capacitor-пульт, ARKit/LiDAR-сканер, Android-игры и demo-приложения. Каталог: [все проекты](https://veless222.github.io/projects.html#mobile) · [приложения с экранами](https://veless222.github.io/apps.html)
 
 ## Все проекты
 
