@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/nordekor-logo.jpg" width="96" alt="Nordekor"></p>
+
 # Industrial AI · agent systems
 
 Строю проверяемые AI-системы для промышленности и сервиса: human-in-the-loop,
