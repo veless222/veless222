@@ -38,6 +38,10 @@ HTML/CSS/JS + Telegram WebApp.
 
 Python · FastAPI · Pydantic · React/TypeScript · Node · PostgreSQL · Docker · MCP · RAG · GitHub Actions.
 
+## Портфолио
+
+Сайт: [veless222.github.io](https://veless222.github.io/)
+
 ## Контакты
 
 - Сайт: [nordicore.ru](https://nordicore.ru/)
