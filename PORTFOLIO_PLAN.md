@@ -15,7 +15,7 @@
 
 - [ ] 2–3 скриншота/GIF для vibro case (demo-only, без клиентских данных).
 - [ ] 2-минутное видео по Grok bridge.
-- [ ] Case study PDF/Notion по Nordicore Agent (sanitized, NDA-safe).
+- [ ] Case study PDF/Notion по NORDCORE Agent (sanitized, NDA-safe).
 - [ ] README для `object_scan_nn` (если решите показывать).
 - [ ] Починить remote `portal-vedy` (сейчас указывает на чужой Hello-World).
 - [ ] Пометить форки `fish-speech` / `predictive-maintenance-mcp` как fork.

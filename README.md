@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/nordekor-logo.png" width="96" alt="Nordekor"></p>
+<p align="center"><img src="assets/nordekor-logo.png" width="96" alt="Nordcore"></p>
 
 # Industrial AI · agent systems
 
@@ -17,7 +17,7 @@ MCP-инструменты, evidence-first отчёты, детерминиро�
 
 ## Публично / NDA
 
-Публично: 4 sanitized-кейса и bridge. Код Nordicore Agent, клиентские данные, реальные метрики и NDA-детали — private/по запросу. Подробная матрица: [Project Atlas](https://github.com/veless222/project-atlas#публикационная-матрица).
+Публично: 4 sanitized-кейса и bridge. Код NORDCORE Agent, клиентские данные, реальные метрики и NDA-детали — private/по запросу. Подробная матрица: [Project Atlas](https://github.com/veless222/project-atlas#публикационная-матрица).
 
 [English one-pager](https://veless222.github.io/en.html)
 
@@ -32,12 +32,12 @@ Grok имеет только GitHub — мост запускает DeepSeek ч�
 issue → runner → патч → тесты → PR. Allowlist путей, без доступа к серверу.
 **Код:** [grok-deepseek-bridge](https://github.com/veless222/grok-deepseek-bridge)
 
-### 3. Nordekor — Telegram Mini App
+### 3. Nordcore — Telegram Mini App
 Лид-магнит: за 5 вопросов показывает, где ИИ-агент окупится, а где нет.
 HTML/CSS/JS + Telegram WebApp.
 **Код:** [nordekor-mini-app](https://github.com/veless222/nordekor-mini-app)
 
-### 4. Nordicore Agent — industrial agent platform
+### 4. NORDCORE Agent — industrial agent platform
 Тикеты, смены, job, human-gate, MCP, evidence, learning loop. Код приватный (NDA).
 **Case study:** [nordicore-agent-case](https://github.com/veless222/nordicore-agent-case) · demo/архитектурный разбор — по запросу.
 
