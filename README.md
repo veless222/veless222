@@ -1,75 +1,49 @@
-<p align="center"><img src="assets/nordekor-logo.png" width="96" alt="Nordcore"></p>
+# NORDCORE · ИИ для промышленности и сервиса
 
-# Industrial AI · agent systems
+![public](docs/assets/badge-1.png) ![профиль](docs/assets/badge-2.png) ![кейсы](docs/assets/badge-3.png)
 
-Строю проверяемые AI-системы для промышленности и сервиса: human-in-the-loop,
-MCP-инструменты, evidence-first отчёты, детерминированные правила и честные ограничения.
+![NORDCORE Industrial AI — Промышленная диагностика и агентные системы](docs/assets/cover.png)
 
-Не «ещё один чат с нейросетью», а инженерия вокруг агента: кто принимает решение,
-что считается доказательством, что происходит при сбое и где человек обязателен.
+Проектирую системы, в которых инженер может проверить источник вывода, а оператор — принять или отклонить действие. В портфолио есть разборы рабочих сценариев, демонстрационные экраны и открытый проект с тестами.
 
+[Сайт](https://nordicore.ru/) · [English](https://nordicore.ru/en/) · [Карта проектов](https://github.com/veless222/project-atlas) · [Примеры интерфейсов](https://nordicore.ru/portfolio/apps.html)
 
-## Для кого
+## С чего начать
 
-- **CTO / техлид:** код, тесты и схема агентного контура.
-- **Промышленный заказчик:** кейсы, ограничения, human-gate и отсутствие OT-write.
-- **HR:** 4 флагмана, стек и живой сайт без выдуманных метрик.
+| Вопрос | Что открыть |
+|---|---|
+| Почему в отчёте о вибрации стоит зона C? | [NORDCORE Vibro](https://github.com/veless222/vibro-diagnostics-case) — измерение, пороги и сработавшее правило на демонстрационных данных |
+| Кто разрешает публикацию отчёта за смену? | [NORDCORE Agent](https://github.com/veless222/nordicore-agent-case) — макеты очереди задач, карточки согласования и журнала событий |
+| Как отличить языковую норму от авторского толкования? | [Language Lab](https://github.com/veless222/language-lab-case) — метки ответов, происхождение примеров и экраны демостенда |
+| Как проверить патч, предложенный моделью? | [Grok → DeepSeek](https://github.com/veless222/grok-deepseek-bridge) — открытый код, GitHub Actions и [тесты](https://github.com/veless222/grok-deepseek-bridge/blob/main/tests/test_grok_deepseek_agent.py) |
 
-## Публично / NDA
+## Как мастер проверяет отчёт
 
-Публично: 4 sanitized-кейса и bridge. Код NORDCORE Agent, клиентские данные, реальные метрики и NDA-детали — private/по запросу. Подробная матрица: [Project Atlas](https://github.com/veless222/project-atlas#публикационная-матрица).
+```mermaid
+flowchart LR
+    A["Запрос за смену"] --> B["Чтение журнала"]
+    B --> C["Черновик и основания"]
+    C --> D{"Решение мастера"}
+    D -->|Разрешить| E["Публикация"]
+    D -->|Отклонить| F["Без публикации"]
+```
 
-[English one-pager](https://veless222.github.io/en.html)
+Это один сценарий NORDCORE Agent. Мастер запрашивает сводку по простоям. Агент получает данные через инструменты чтения и собирает черновик. В карточке мастер видит факты и канал отправки. После согласования результат можно сверить с журналом событий по идентификатору `trace_id`.
 
-## Флагманы
+**Как проверить за две минуты.** В [PDF кейса](https://raw.githubusercontent.com/veless222/nordicore-agent-case/main/docs/case-study.pdf) откройте страницы 5–7. Сначала найдите ожидающий решения отчёт, затем основание для публикации и запись о результате. Это макеты с синтетическими данными. Для просмотра не нужны доступ к стенду или учётная запись.
 
-### 1. Вибродиагностика — от спектра к проверяемому отчёту
-ISO 10816-3, детерминированные правила, evidence на каждый вывод, RAG отдельно от диагноза.
-**Case study:** [vibro-diagnostics-case](https://github.com/veless222/vibro-diagnostics-case)
+## Инженерная работа
 
-### 2. Grok → DeepSeek: агент через GitHub
-Grok имеет только GitHub — мост запускает DeepSeek через Actions:
-issue → runner → патч → тесты → PR. Allowlist путей, без доступа к серверу.
-**Код:** [grok-deepseek-bridge](https://github.com/veless222/grok-deepseek-bridge)
+- Проектирую сервисы на Python и FastAPI, описываю входные данные в Pydantic.
+- Подключаю инструменты через MCP и разделяю чтение данных и действия, требующие согласования.
+- Для диагностики выношу расчёты в проверяемые правила. Поиск по документам помогает сверить методику.
+- Собираю операторские интерфейсы на React и TypeScript. Для сервисов использую также Node.js и PostgreSQL.
+- Проверяю изменения тестами и настраиваю сборку в Docker и GitHub Actions.
 
-### 3. Nordcore — Telegram Mini App
-Лид-магнит: за 5 вопросов показывает, где ИИ-агент окупится, а где нет.
-HTML/CSS/JS + Telegram WebApp.
-**Код:** [nordekor-mini-app](https://github.com/veless222/nordekor-mini-app)
+Отдельное направление — мобильные интерфейсы на iOS и Android, включая пульт на Capacitor и съёмку объектов с ARKit и LiDAR. [Обзор мобильных работ](https://nordicore.ru/portfolio/projects.html#mobile)
 
-### 4. NORDCORE Agent — industrial agent platform
-Тикеты, смены, job, human-gate, MCP, evidence, learning loop. Код приватный (NDA).
-**Case study:** [nordicore-agent-case](https://github.com/veless222/nordicore-agent-case) · demo/архитектурный разбор — по запросу.
+## Границы публикации
 
-## Что умею
+Три кейса показывают ход проверки и ограничения примеров. Код промышленных систем, сведения о заказчиках и данные обучения закрыты. Публичные материалы не дают доступа к оборудованию. Условия использования каждого проекта указаны в его репозитории.
 
-- проектировать агентные системы с human-in-the-loop;
-- строить MCP/tool-слои и безопасные границы;
-- делать детерминированное ядро + LLM только там, где он уместен;
-- упаковывать сложное в отчёт, который понимает не только инженер;
-- доводить до тестов, CI, Docker и эксплуатации.
-
-## Стек
-
-Python · FastAPI · Pydantic · React/TypeScript · Node · PostgreSQL · Docker · MCP · RAG · GitHub Actions.
-
-## Портфолио
-
-Сайт: [veless222.github.io](https://veless222.github.io/)
-
-## Language Lab
-
-Обучение агента русскому языку без смешивания нормативного и интерпретативного слоёв: SFT/LoRA, IAA, провенанс; «Коловрат» — `modern_myth`, не древний канон. [case](https://github.com/veless222/language-lab-case)
-
-## Мобильные приложения
-
-iOS/Android: Capacitor-пульт, ARKit/LiDAR-сканер, Android-игры и demo-приложения. Каталог: [все проекты](https://veless222.github.io/projects.html#mobile) · [приложения с экранами](https://veless222.github.io/apps.html)
-
-## Все проекты
-
-Карта: [project-atlas](https://github.com/veless222/project-atlas) · [страница проектов](https://veless222.github.io/projects.html)
-
-## Контакты
-
-- Сайт: [nordicore.ru](https://nordicore.ru/)
-- Telegram: [@nordekor](https://t.me/nordekor)
+[Портфолио и контакты](https://nordicore.ru/portfolio/) · [Лицензия репозитория профиля](LICENSE)
